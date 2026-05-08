@@ -1,0 +1,5 @@
+/build/
+/bin/
+/.vscode/
+/tools/premake5.exe
+

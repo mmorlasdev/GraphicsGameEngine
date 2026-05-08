@@ -1,0 +1,52 @@
+# Blender 4.1.1 MTL File: 'CatTurn.blend'
+# www.blender.org
+
+newmtl CatBackLeg
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd textures/CatBackLeg_color.png
+map_Ns textures/CatBackLeg_roughness.png
+
+newmtl CatFrontLeg
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd textures/CatFrontLeg_color.png
+map_Ns textures/CatFrontLeg_roughness.png
+
+newmtl CatJoints
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd textures/CatJoints_color.png
+map_Ns textures/CatJoints_roughness.png
+
+newmtl CatSkull
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd textures/CatSkull_color.png
+map_Ns textures/CatSkull_roughness.png
+
+newmtl CatSpine
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd textures/CatSpine_color.png
+map_Ns textures/CatSpine_roughness.png
